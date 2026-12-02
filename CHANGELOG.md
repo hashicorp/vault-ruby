@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## v0.21.0 (December 2, 2026)
+
+BUG FIXES
+
+- Fixed `ArgumentError: wrong number of arguments` when parsing Vault responses with json gem 3.0+, which no longer accepts the parse options hash as a positional argument. Options are now passed as keyword arguments, and the redundant `create_additions: false` option (already the `JSON.parse` default) was removed. [GH-427]
+
 ## v0.20.1 (March 31, 2026)
 
 BUG FIXES
